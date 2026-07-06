@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title><%= title %></title>
+</head>
+<body>
+  <h1><%= title %></h1>
+  <% if (user) { %>
+    <p>Olá, <%= user.nome %>!</p>
+    <a href="/auth/logout">Sair</a>
+  <% } else { %>
+    <a href="/auth/login">Entrar</a>
+  <% } %>
+</body>
+</html>

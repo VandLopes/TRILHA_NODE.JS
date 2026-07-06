@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title><%= title %></title>
+</head>
+<body>
+  <h1><%= title %></h1>
+  <% if (error) { %>
+    <p style="color:red"><%= error %></p>
+  <% } %>
+  <form action="/auth/login" method="POST">
+    <input type="hidden" name="csrfToken" value="<%= csrfToken %>">
+    <p>
+      <label>E-mail:</label><br>
+      <input type="email" name="email" required>
+    </p>
+    <p>
+      <label>Senha:</label><br>
+      <input type="password" name="password" required>
+    </p>
+    <button type="submit">Entrar</button>
+  </form>
+</body>
+</html>

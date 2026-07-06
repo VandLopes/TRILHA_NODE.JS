@@ -1,0 +1,2 @@
+Olá Vanderlei!
+Esse é um teste lendo arquivos com Node.js 26/05/2026!

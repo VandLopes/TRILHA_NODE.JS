@@ -1,0 +1,36 @@
+2026-07-04 14:40:48 [INFO] Servidor iniciado na porta 3000
+2026-07-04 14:57:15 [INFO] Servidor iniciado na porta 3001 
+2026-07-04 15:29:00 [INFO] Requisição recebida: GET /
+2026-07-04 15:29:00 [INFO] Requisição recebida: GET /css/style.css
+2026-07-04 15:29:00 [INFO] Requisição recebida: GET /css/style.css
+2026-07-04 15:29:04 [INFO] Requisição recebida: GET /chat
+2026-07-04 15:29:04 [INFO] Requisição recebida: GET /css/style.css
+2026-07-04 15:29:04 [INFO] Requisição recebida: GET /js/chat.js
+2026-07-04 15:29:04 [INFO] Novo cliente conectado ao chat: QMl-OuhdESq_vlWqAAAB
+2026-07-04 15:29:04 [INFO] Requisição recebida: GET /css/style.css
+2026-07-04 15:29:08 [INFO] Requisição recebida: GET /worker
+2026-07-04 15:29:09 [INFO] Requisição recebida: GET /system
+2026-07-04 15:29:11 [INFO] Requisição recebida: GET /chat
+2026-07-04 15:29:11 [INFO] Requisição recebida: GET /css/style.css
+2026-07-04 15:29:11 [INFO] Requisição recebida: GET /js/chat.js
+2026-07-04 15:29:11 [INFO] Novo cliente conectado ao chat: jxkjIC0HxUnMmqu1AAAD
+2026-07-04 15:29:11 [INFO] Requisição recebida: GET /css/style.css
+2026-07-04 15:29:13 [INFO] Requisição recebida: GET /
+2026-07-04 15:29:13 [INFO] Requisição recebida: GET /css/style.css
+2026-07-04 15:29:13 [INFO] Requisição recebida: GET /css/style.css
+2026-07-04 15:29:14 [INFO] Requisição recebida: GET /api/users
+2026-07-04 15:29:14 [INFO] Controller: recebida solicitação de usuários
+2026-07-04 15:29:14 [INFO] Consultando API pública de usuários
+2026-07-04 15:29:26 [INFO] Cliente desconectado do chat: QMl-OuhdESq_vlWqAAAB
+2026-07-04 15:29:29 [INFO] Requisição recebida: GET /worker
+2026-07-04 15:29:39 [INFO] Chat: vanderlei - opa
+2026-07-04 15:29:48 [INFO] Chat: junior - oii vanderlei
+2026-07-04 15:30:01 [INFO] Requisição recebida: GET /chat
+2026-07-04 15:30:01 [INFO] Requisição recebida: GET /css/style.css
+2026-07-04 15:30:01 [INFO] Requisição recebida: GET /js/chat.js
+2026-07-04 15:30:01 [INFO] Novo cliente conectado ao chat: LUnL4QahuZAZoEeoAAAF
+2026-07-04 15:30:01 [INFO] Requisição recebida: GET /css/style.css
+2026-07-04 15:30:10 [INFO] Chat: cleude - opa galera
+2026-07-04 15:30:21 [INFO] Chat: vanderlei - oii cleude
+2026-07-04 15:30:27 [INFO] Cliente desconectado do chat: LUnL4QahuZAZoEeoAAAF
+2026-07-04 15:30:28 [INFO] Cliente desconectado do chat: jxkjIC0HxUnMmqu1AAAD

@@ -1,0 +1,39 @@
+{
+    "aplicacao": "Sistema de Teste FS",
+    "versao": "1.0.0",
+    "ativo": true,
+    "dataGeracao": "2026-06-02T14:00:00Z",
+    "usuarios": [
+      {
+        "id": 1,
+        "nome": "Vanderlei Medeiros",
+        "email": "vanderlei@email.com",
+        "perfil": "admin"
+      },
+      {
+        "id": 2,
+        "nome": "João Silva",
+        "email": "joao@email.com",
+        "perfil": "usuario"
+      }
+    ],
+    "configuracoes": {
+      "tema": "dark",
+      "notificacoes": true,
+      "idioma": "pt-BR"
+    },
+    "produtos": [
+      {
+        "codigo": "P001",
+        "descricao": "Notebook",
+        "valor": 4500.99,
+        "estoque": 12
+      },
+      {
+        "codigo": "P002",
+        "descricao": "Mouse Gamer",
+        "valor": 199.9,
+        "estoque": 45
+      }
+    ]
+  }

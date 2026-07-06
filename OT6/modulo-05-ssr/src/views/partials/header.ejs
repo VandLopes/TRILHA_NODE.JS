@@ -1,0 +1,25 @@
+<header>
+    <div class="header-top">
+        <strong>UniSenai - Módulo 5</strong>
+
+        <nav>
+            <a href="/">Home</a>
+            <a href="/about">Sobre</a>
+            <a href="/usuarios">Usuários</a>
+            <a href="/usuarios/novo">Cadastrar</a>
+        </nav>
+    </div>
+
+    <div class="menu-dinamico">
+        <span>Últimos usuários:</span>
+        <% if (menuUsuarios && menuUsuarios.length) { %>
+            <ul>
+                <% menuUsuarios.forEach(usuario => { %>
+                    <li><%= usuario.nome %></li>
+                <% }) %>
+            </ul>
+        <% } else { %>
+            <p>Nenhum usuário cadastrado ainda.</p>
+        <% } %>
+    </div>
+</header>
